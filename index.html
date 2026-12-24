@@ -1,547 +1,405 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="Discover, explore and create with the best AI tools. Welcome to VYZE.">
-<title>VYZE — Discover AI. Do More.</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="VYZE — Discover AI tools. Think bigger. Create beyond.">
+<title>VYZE — Discover. Create. Build.</title>
 
 <style>
-:root {
-  --black:#111;
-  --grey:#777;
-  --light:#f5f5f3;
-  --border:#eaeaea;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:'DM Sans',sans-serif;
-  color:var(--black);
-  background:white;
-}
-a {text-decoration:none;color:inherit}
-button,input {font:inherit}
 
-nav {
-  height:76px;
-  padding:0 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  border-bottom:1px solid var(--border);
-  position:sticky;
-  top:0;
-  background:rgba(255,255,255,.95);
-  backdrop-filter:blur(12px);
-  z-index:10;
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #ffffff;
+  color: #171717;
 }
+
+header {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eeeeee;
+}
+
 .logo {
-  font-size:30px;
-  font-weight:800;
-  letter-spacing:-2px;
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -2px;
 }
-.logo span {color:#999}
-.navlinks {display:flex;align-items:center;gap:30px;font-size:13px}
-.navlinks a:hover {opacity:.5}
-.navbtn {
-  background:#111;color:white;
-  padding:12px 20px;border-radius:30px;
+
+.logo span { color: #888; }
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  margin-left: 25px;
+  font-size: 14px;
 }
 
 .hero {
-  min-height:570px;
-  padding:90px 8%;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:35px;
-  overflow:hidden;
-}
-.eyebrow {
-  font-size:11px;
-  letter-spacing:2px;
-  color:#777;
-  margin-bottom:23px;
-}
-.hero h1 {
-  font-size:clamp(48px,6vw,78px);
-  line-height:1.02;
-  letter-spacing:-5px;
-  font-weight:800;
-}
-.hero h1 span {color:#999}
-.hero p {
-  color:#777;
-  max-width:410px;
-  margin:22px 0 30px;
-  line-height:1.8;
-  font-size:14px;
-}
-.search {
-  display:flex;
-  max-width:440px;
-  border:1px solid #ddd;
-  padding:6px;
-  border-radius:50px;
-  box-shadow:0 8px 30px #00000008;
-}
-.search input {
-  border:0;outline:0;
-  flex:1;min-width:0;
-  padding:12px 17px;
-}
-.search button {
-  background:#111;color:white;
-  border:0;border-radius:40px;
-  padding:12px 20px;
-  cursor:pointer;
+  padding: 110px 8% 75px;
 }
 
-.artwork {
-  min-height:360px;
-  background:#f4f4f2;
-  border-radius:25px;
-  position:relative;
-  overflow:hidden;
-  display:flex;
-  justify-content:center;
-  align-items:center;
+.tag {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #777;
+  font-weight: 700;
 }
-.art-circle {
-  width:240px;height:240px;
-  border-radius:50%;
-  background:linear-gradient(145deg,#fff,#bdbdbd);
-  box-shadow:inset -20px -20px 40px #8885,0 20px 50px #0002;
-  position:absolute;
+
+.hero h1 {
+  font-size: clamp(48px, 8vw, 88px);
+  letter-spacing: -5px;
+  line-height: 1.04;
+  margin: 25px 0;
 }
-.art-square {
-  width:145px;height:145px;
-  background:#222;
-  transform:rotate(35deg);
-  border-radius:25px;
-  position:absolute;
-  right:13%;top:13%;
-  opacity:.95;
+
+.hero h1 span { color: #999; }
+
+.hero p {
+  color: #777;
+  font-size: 17px;
+  line-height: 1.8;
 }
-.art-orbit {
-  width:310px;height:140px;
-  border:1px solid #999;
-  border-radius:50%;
-  transform:rotate(-35deg);
-  position:absolute;
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 28px;
+  background: #171717;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .2s;
 }
-.art-star {
-  position:absolute;
-  font-size:50px;
-  color:#111;
-  top:15%;left:14%;
+
+.button:hover { background: #555; }
+
+.creative {
+  margin: 25px 8% 90px;
+  padding: 55px;
+  background: #f5f5f5;
+  border-radius: 18px;
 }
-.art-label {
-  position:absolute;
-  bottom:22px;left:25px;
-  font-size:11px;
-  letter-spacing:3px;
-  color:#777;
+
+.creative small {
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: #777;
+}
+
+.creative h2 {
+  font-size: clamp(32px, 5vw, 55px);
+  letter-spacing: -2px;
+  margin: 22px 0;
+}
+
+.creative p {
+  color: #666;
+  line-height: 1.8;
+  max-width: 550px;
 }
 
 .section {
-  padding:65px 8%;
+  padding: 30px 8% 100px;
 }
-.section-head {
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  margin-bottom:27px;
-  gap:15px;
-}
-.section-head h2 {
-  font-size:30px;
-  letter-spacing:-1.5px;
-}
-.section-head p {font-size:13px;color:#888}
-.category-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
-}
-.category {
-  padding:27px 22px;
-  border:1px solid var(--border);
-  border-radius:16px;
-  transition:.25s;
-  cursor:pointer;
-}
-.category:hover {
-  background:#f7f7f6;
-  transform:translateY(-5px);
-}
-.category-icon {
-  font-size:26px;
-  margin-bottom:19px;
-}
-.category h3 {font-size:16px}
-.category p {font-size:12px;color:#888;margin-top:5px}
 
-.filter-list {
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  margin-bottom:25px;
+.section h2 {
+  font-size: 38px;
+  letter-spacing: -1.5px;
+  margin-bottom: 12px;
 }
+
+.subtitle {
+  color: #888;
+  margin-bottom: 30px;
+}
+
+.search {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid #e5e5e5;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.search:focus { border-color: #777; }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
 .filter {
-  border:1px solid #e5e5e5;
-  background:white;
-  padding:9px 17px;
-  border-radius:30px;
-  font-size:12px;
-  cursor:pointer;
-  transition:.2s;
-}
-.filter.active,.filter:hover {
-  background:#111;color:white;border-color:#111;
+  padding: 10px 18px;
+  background: white;
+  border: 1px solid #e5e5e5;
+  border-radius: 30px;
+  cursor: pointer;
 }
 
-.tools-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
-}
-.tool {
-  padding:23px;
-  border:1px solid var(--border);
-  border-radius:16px;
-  min-height:210px;
-  display:flex;
-  flex-direction:column;
-  transition:.25s;
-}
-.tool:hover {
-  transform:translateY(-5px);
-  box-shadow:0 15px 35px #00000008;
-  border-color:#bbb;
-}
-.tool-top {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-}
-.tool-icon {
-  width:44px;height:44px;
-  background:#f2f2f2;
-  display:grid;
-  place-items:center;
-  border-radius:12px;
-  font-size:20px;
-  font-weight:700;
-}
-.tag {
-  font-size:10px;
-  background:#f3f3f3;
-  padding:6px 11px;
-  border-radius:20px;
-  color:#666;
-}
-.tool h3 {font-size:17px;margin-top:20px}
-.tool p {
-  color:#888;font-size:12px;
-  margin:6px 0 18px;
-  flex:1;line-height:1.7;
-}
-.tool a {
-  font-size:12px;font-weight:700;
-  border-top:1px solid #eee;
-  padding-top:14px;
-}
-.tool a:hover {color:#888}
-.no-results {
-  display:none;
-  grid-column:1/-1;
-  text-align:center;
-  padding:40px;
-  color:#888;
+.filter.active {
+  background: #171717;
+  color: white;
 }
 
-.banner {
-  margin:40px 8% 80px;
-  background:#f5f5f3;
-  border-radius:22px;
-  padding:65px 30px;
-  text-align:center;
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
 }
-.banner .eyebrow {margin-bottom:14px}
-.banner h2 {font-size:36px;letter-spacing:-2px}
-.banner p {color:#888;font-size:13px;margin:12px 0 25px}
-.banner a {
-  display:inline-block;
-  background:#111;color:white;
-  padding:13px 23px;
-  border-radius:30px;
-  font-size:12px;
+
+.card {
+  padding: 26px;
+  border: 1px solid #eeeeee;
+  border-radius: 13px;
+  transition: .25s;
+  display: flex;
+  flex-direction: column;
+  min-height: 215px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #0000000b;
+  border-color: #ccc;
+}
+
+.card .icon {
+  font-size: 28px;
+  margin-bottom: 22px;
+}
+
+.card h3 { font-size: 20px; }
+
+.card p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 10px;
+  flex: 1;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 22px;
+  color: #171717;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a:hover { text-decoration: underline; }
+
+.empty {
+  display: none;
+  color: #888;
+  padding: 30px 0;
 }
 
 footer {
-  border-top:1px solid var(--border);
-  padding:30px 8%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:15px;
+  padding: 40px 8%;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  color: #888;
+  font-size: 13px;
 }
-footer strong {font-size:24px;letter-spacing:-2px}
-footer p {font-size:11px;color:#888}
 
-@media(max-width:800px) {
-  .hero {grid-template-columns:1fr;padding:75px 7%}
-  .artwork {min-height:300px}
-  .category-grid {grid-template-columns:repeat(2,1fr)}
-  .tools-grid {grid-template-columns:repeat(2,1fr)}
-  .section {padding:50px 7%}
+@media(max-width: 900px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
 }
-@media(max-width:520px) {
-  nav {padding:0 5%;height:68px}
-  .navlinks {gap:13px;font-size:11px}
-  .navlinks a:nth-child(2) {display:none}
-  .navbtn {padding:10px 13px}
-  .hero h1 {letter-spacing:-3px}
-  .category-grid,.tools-grid {grid-template-columns:1fr}
-  .banner {margin:20px 5% 55px}
-  .banner h2 {font-size:28px}
-  footer {padding:25px 5%}
+
+@media(max-width: 600px) {
+  header { padding: 0 5%; height: 70px; }
+  nav a { margin-left: 12px; font-size: 12px; }
+  .hero { padding: 75px 6%; }
+  .hero h1 { letter-spacing: -3px; }
+  .creative { margin: 15px 5% 60px; padding: 30px; }
+  .section { padding: 20px 5% 65px; }
+  .grid { grid-template-columns: 1fr; }
+  footer { padding: 30px 5%; gap: 15px; flex-wrap: wrap; }
 }
 </style>
 </head>
 
 <body>
 
-<nav>
-  <a href="#" class="logo">VYZE<span>.</span></a>
-  <div class="navlinks">
-    <a href="#tools">Tools</a>
-    <a href="#categories">Categories</a>
-    <a href="#about">About</a>
-    <a href="#tools" class="navbtn">Explore ↗</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <div>
-    <div class="eyebrow">✦ EXPLORE. CREATE. INNOVATE.</div>
-    <h1>Discover AI.<br><span>Do More.</span></h1>
-    <p>Your all-in-one destination to discover creative AI tools, explore new possibilities and turn your ideas into reality.</p>
-
-    <form class="search" id="searchForm">
-      <input id="searchInput" type="search" placeholder="Search AI tools..." aria-label="Search AI tools">
-      <button type="submit">Search ↗</button>
-    </form>
-  </div>
-
-  <div class="artwork">
-    <div class="art-circle"></div>
-    <div class="art-square"></div>
-    <div class="art-orbit"></div>
-    <div class="art-star">✦</div>
-    <div class="art-label">THE FUTURE IS CREATIVE — VYZE</div>
-  </div>
+<header>
+  <div class="logo">VYZE<span>.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#creative">Creative Mind</a>
+    <a href="#tools">Explore</a>
+  </nav>
 </header>
 
-<section class="section" id="categories">
-  <div class="section-head">
-    <div>
-      <h2>Popular Collections</h2>
-      <p>Find the tools that match your imagination.</p>
-    </div>
-    <p>EXPLORE VYZE ↗</p>
-  </div>
+<section class="hero" id="home">
+  <div class="tag">WELCOME TO THE AI UNIVERSE</div>
+  <h1>Think bigger.<br><span>Create beyond.</span></h1>
+  <p>
+    Discover powerful AI tools that help you imagine,
+    create, design and build without limits.
+  </p>
+  <a href="#tools" class="button">Explore AI tools ↗</a>
+</section>
 
-  <div class="category-grid">
-    <div class="category" data-category="Writing">
-      <div class="category-icon">✍</div>
-      <h3>AI Writing</h3>
-      <p>Write, plan and create.</p>
-    </div>
-    <div class="category" data-category="Image">
-      <div class="category-icon">✧</div>
-      <h3>AI Images</h3>
-      <p>Bring visuals to life.</p>
-    </div>
-    <div class="category" data-category="Video">
-      <div class="category-icon">▶</div>
-      <h3>AI Video</h3>
-      <p>Create moving stories.</p>
-    </div>
-    <div class="category" data-category="Productivity">
-      <div class="category-icon">▦</div>
-      <h3>Productivity</h3>
-      <p>Work smarter every day.</p>
-    </div>
-  </div>
+<section class="creative" id="creative">
+  <small>01 — THE CREATIVE MIND</small>
+  <h2>Your mind is the<br>ultimate creative tool.</h2>
+  <p>
+    Every great idea begins with imagination.
+    Explore new possibilities, experiment with
+    technology and turn your creative vision
+    into something real.
+  </p>
+  <a href="#tools" class="button">Start creating ↗</a>
 </section>
 
 <section class="section" id="tools">
-  <div class="section-head">
-    <div>
-      <h2>Discover the tools.</h2>
-      <p>A collection of creative and useful AI platforms.</p>
-    </div>
-    <p id="count">6 TOOLS</p>
+  <h2>Explore AI tools.</h2>
+  <p class="subtitle">Your next big idea starts here.</p>
+
+  <input
+    type="text"
+    class="search"
+    id="search"
+    placeholder="Search your favourite AI tools..."
+    aria-label="Search AI tools"
+  >
+
+  <div class="filters">
+    <button class="filter active" data-category="all">All tools</button>
+    <button class="filter" data-category="assistant">AI Assistants</button>
+    <button class="filter" data-category="creative">Creative</button>
+    <button class="filter" data-category="video">Video</button>
+    <button class="filter" data-category="search">Research</button>
+    <button class="filter" data-category="build">Build</button>
   </div>
 
-  <div class="filter-list">
-    <button class="filter active" data-filter="All">All</button>
-    <button class="filter" data-filter="Writing">Writing</button>
-    <button class="filter" data-filter="Image">Images</button>
-    <button class="filter" data-filter="Video">Video</button>
-    <button class="filter" data-filter="Productivity">Productivity</button>
-  </div>
+  <div class="grid" id="toolGrid">
 
-  <div class="tools-grid" id="toolsGrid">
-
-    <article class="tool" data-name="ChatGPT" data-category="Writing Productivity">
-      <div class="tool-top">
-        <div class="tool-icon">✳</div>
-        <span class="tag">Popular</span>
-      </div>
+    <article class="card" data-name="chatgpt" data-category="assistant">
+      <div class="icon">✳</div>
       <h3>ChatGPT</h3>
-      <p>Explore an AI assistant for ideas, writing, learning and everyday tasks.</p>
-      <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Explore tool ↗</a>
+      <p>Your AI assistant for ideas, writing, learning and productivity.</p>
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Explore ChatGPT ↗</a>
     </article>
 
-    <article class="tool" data-name="Canva" data-category="Image Productivity">
-      <div class="tool-top">
-        <div class="tool-icon">C</div>
-        <span class="tag">Design</span>
-      </div>
-      <h3>Canva</h3>
-      <p>Create presentations, graphics, posters and visual projects.</p>
-      <a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Explore tool ↗</a>
-    </article>
-
-    <article class="tool" data-name="Leonardo AI" data-category="Image">
-      <div class="tool-top">
-        <div class="tool-icon">✧</div>
-        <span class="tag">Creative</span>
-      </div>
-      <h3>Leonardo AI</h3>
-      <p>Discover AI image generation and creative visual tools.</p>
-      <a href="https://leonardo.ai/" target="_blank" rel="noopener noreferrer">Explore tool ↗</a>
-    </article>
-
-    <article class="tool" data-name="Grammarly" data-category="Writing">
-      <div class="tool-top">
-        <div class="tool-icon">G</div>
-        <span class="tag">Writing</span>
-      </div>
-      <h3>Grammarly</h3>
-      <p>Improve your writing and make communication clearer.</p>
-      <a href="https://www.grammarly.com/" target="_blank" rel="noopener noreferrer">Explore tool ↗</a>
-    </article>
-
-    <article class="tool" data-name="Runway" data-category="Video">
-      <div class="tool-top">
-        <div class="tool-icon">R</div>
-        <span class="tag">Video</span>
-      </div>
+    <article class="card" data-name="runway" data-category="video">
+      <div class="icon">▶</div>
       <h3>Runway</h3>
-      <p>Explore AI-powered video creation and editing.</p>
-      <a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">Explore tool ↗</a>
+      <p>Explore AI-powered video generation and creative filmmaking.</p>
+      <a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">Explore Runway ↗</a>
     </article>
 
-    <article class="tool" data-name="Notion AI" data-category="Productivity Writing">
-      <div class="tool-top">
-        <div class="tool-icon">N</div>
-        <span class="tag">Productivity</span>
-      </div>
-      <h3>Notion AI</h3>
-      <p>Organize notes, manage ideas and structure your work.</p>
-      <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer">Explore tool ↗</a>
+    <article class="card" data-name="adobe" data-category="creative">
+      <div class="icon">◈</div>
+      <h3>Adobe</h3>
+      <p>Professional creative tools for design, editing and imagination.</p>
+      <a href="https://www.adobe.com/" target="_blank" rel="noopener noreferrer">Explore Adobe ↗</a>
     </article>
 
-    <div class="no-results" id="noResults">No matching tools found. Try another search.</div>
+    <article class="card" data-name="notch" data-category="creative">
+      <div class="icon">◉</div>
+      <h3>Notch</h3>
+      <p>Real-time visual design and interactive creative experiences.</p>
+      <a href="https://www.notch.one/" target="_blank" rel="noopener noreferrer">Explore Notch ↗</a>
+    </article>
+
+    <article class="card" data-name="perplexity" data-category="search">
+      <div class="icon">⌕</div>
+      <h3>Perplexity</h3>
+      <p>Discover information and research with AI-powered search.</p>
+      <a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Explore Perplexity ↗</a>
+    </article>
+
+    <article class="card" data-name="claude" data-category="assistant">
+      <div class="icon">✺</div>
+      <h3>Claude</h3>
+      <p>AI assistance for thoughtful writing, analysis and coding.</p>
+      <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Explore Claude ↗</a>
+    </article>
+
+    <article class="card" data-name="gemini" data-category="assistant">
+      <div class="icon">✧</div>
+      <h3>Gemini</h3>
+      <p>Google's AI assistant for learning, ideas and productivity.</p>
+      <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Explore Gemini ↗</a>
+    </article>
+
+    <article class="card" data-name="lovable" data-category="build">
+      <div class="icon">♡</div>
+      <h3>Lovable</h3>
+      <p>Build websites and applications with AI-powered development.</p>
+      <a href="https://lovable.dev/" target="_blank" rel="noopener noreferrer">Explore Lovable ↗</a>
+    </article>
+
   </div>
-</section>
 
-<section class="banner" id="about">
-  <div class="eyebrow">✦ THE VYZE ADVANTAGE</div>
-  <h2>Smarter Tools.<br>A Greater You.</h2>
-  <p>Explore. Create. Grow with VYZE.</p>
-  <a href="#tools">Explore VYZE ↗</a>
+  <p class="empty" id="empty">No matching tools found. Try another search.</p>
 </section>
 
 <footer>
   <strong>VYZE.</strong>
-  <p>Discover AI. Do More.</p>
-  <p>© 2026 VYZE. All rights reserved.</p>
+  <span>Discover. Create. Build.</span>
+  <span>© 2026 VYZE</span>
 </footer>
 
 <script>
-const cards = [...document.querySelectorAll('.tool')];
-const searchInput = document.getElementById('searchInput');
-const filters = [...document.querySelectorAll('.filter')];
-const noResults = document.getElementById('noResults');
-const count = document.getElementById('count');
+const search = document.getElementById("search");
+const cards = document.querySelectorAll(".card");
+const filters = document.querySelectorAll(".filter");
+const empty = document.getElementById("empty");
 
-let activeCategory = 'All';
+let category = "all";
 
 function updateTools() {
-  const query = searchInput.value.toLowerCase().trim();
+  const query = search.value.toLowerCase().trim();
   let visible = 0;
 
   cards.forEach(card => {
+    const name = card.dataset.name;
+    const type = card.dataset.category;
     const matchesSearch =
-      card.dataset.name.toLowerCase().includes(query) ||
+      name.includes(query) ||
       card.innerText.toLowerCase().includes(query);
-
     const matchesCategory =
-      activeCategory === 'All' ||
-      card.dataset.category.split(' ').includes(activeCategory);
+      category === "all" || category === type;
 
     const show = matchesSearch && matchesCategory;
-    card.style.display = show ? 'flex' : 'none';
+    card.style.display = show ? "flex" : "none";
+
     if (show) visible++;
   });
 
-  noResults.style.display = visible ? 'none' : 'block';
-  count.textContent = visible + (visible === 1 ? ' TOOL' : ' TOOLS');
+  empty.style.display = visible ? "none" : "block";
 }
 
+search.addEventListener("input", updateTools);
+
 filters.forEach(button => {
-  button.addEventListener('click', () => {
-    activeCategory = button.dataset.filter;
-
-    filters.forEach(item => item.classList.remove('active'));
-    button.classList.add('active');
-
+  button.addEventListener("click", () => {
+    filters.forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    category = button.dataset.category;
     updateTools();
   });
-});
-
-document.querySelectorAll('.category').forEach(category => {
-  category.addEventListener('click', () => {
-    activeCategory = category.dataset.category;
-
-    filters.forEach(item => {
-      item.classList.toggle('active', item.dataset.filter === activeCategory);
-    });
-
-    searchInput.value = '';
-    updateTools();
-    document.getElementById('tools').scrollIntoView({behavior:'smooth'});
-  });
-});
-
-searchInput.addEventListener('input', updateTools);
-
-document.getElementById('searchForm').addEventListener('submit', event => {
-  event.preventDefault();
-  updateTools();
-  document.getElementById('tools').scrollIntoView({behavior:'smooth'});
 });
 </script>
 

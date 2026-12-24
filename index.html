@@ -1,12 +1,11 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="VYZE — Discover AI tools. Think bigger. Create beyond.">
+<meta name="description" content="VYZE — Discover, create and build with 16 powerful AI tools.">
 <title>VYZE — Discover. Create. Build.</title>
 
 <style>
@@ -16,146 +15,183 @@
   box-sizing: border-box;
 }
 
+html { scroll-behavior: smooth; }
+
 body {
   font-family: Inter, Arial, sans-serif;
-  background: #ffffff;
+  background: #fff;
   color: #171717;
 }
 
 header {
-  height: 85px;
+  height: 82px;
   padding: 0 8%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #eeeeee;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,.96);
+  backdrop-filter: blur(12px);
+  z-index: 10;
 }
 
 .logo {
-  font-size: 32px;
+  font-size: 34px;
   font-weight: 900;
   letter-spacing: -2px;
 }
 
-.logo span { color: #888; }
+.logo span { color: #999; }
+
+nav {
+  display: flex;
+  gap: 28px;
+}
 
 nav a {
   text-decoration: none;
   color: #555;
-  margin-left: 25px;
   font-size: 14px;
 }
 
+nav a:hover { color: #000; }
+
 .hero {
-  padding: 110px 8% 75px;
+  padding: 115px 8% 90px;
 }
 
-.tag {
-  font-size: 12px;
+.eyebrow {
+  font-size: 11px;
   letter-spacing: 3px;
-  color: #777;
+  color: #888;
   font-weight: 700;
 }
 
 .hero h1 {
-  font-size: clamp(48px, 8vw, 88px);
-  letter-spacing: -5px;
-  line-height: 1.04;
-  margin: 25px 0;
+  font-size: clamp(50px, 8vw, 94px);
+  letter-spacing: -6px;
+  line-height: 1.03;
+  margin: 28px 0;
 }
 
-.hero h1 span { color: #999; }
+.hero h1 span { color: #aaa; }
 
 .hero p {
   color: #777;
   font-size: 17px;
   line-height: 1.8;
+  max-width: 520px;
 }
 
-.button {
+.btn {
   display: inline-block;
   margin-top: 30px;
-  padding: 15px 28px;
+  padding: 16px 26px;
+  border-radius: 7px;
   background: #171717;
   color: white;
-  border-radius: 8px;
   text-decoration: none;
   font-size: 14px;
   transition: .2s;
 }
 
-.button:hover { background: #555; }
+.btn:hover {
+  background: #444;
+  transform: translateY(-2px);
+}
 
 .creative {
-  margin: 25px 8% 90px;
-  padding: 55px;
-  background: #f5f5f5;
+  margin: 0 8% 90px;
+  padding: 65px;
   border-radius: 18px;
+  background: #f5f5f5;
+  position: relative;
+  overflow: hidden;
+}
+
+.creative::after {
+  content: "✳";
+  position: absolute;
+  right: 55px;
+  top: 25px;
+  font-size: 160px;
+  color: #e7e7e7;
 }
 
 .creative small {
+  font-size: 11px;
   letter-spacing: 3px;
-  font-weight: 700;
-  color: #777;
+  font-weight: bold;
+  color: #888;
 }
 
 .creative h2 {
-  font-size: clamp(32px, 5vw, 55px);
-  letter-spacing: -2px;
-  margin: 22px 0;
+  font-size: clamp(35px, 5vw, 58px);
+  letter-spacing: -3px;
+  margin: 24px 0;
+  position: relative;
+  z-index: 1;
 }
 
 .creative p {
-  color: #666;
+  max-width: 510px;
+  color: #777;
   line-height: 1.8;
-  max-width: 550px;
+  position: relative;
+  z-index: 1;
 }
 
 .section {
-  padding: 30px 8% 100px;
+  padding: 25px 8% 100px;
 }
 
-.section h2 {
-  font-size: 38px;
-  letter-spacing: -1.5px;
-  margin-bottom: 12px;
+.section-title {
+  font-size: 42px;
+  letter-spacing: -2px;
 }
 
 .subtitle {
   color: #888;
-  margin-bottom: 30px;
+  margin: 12px 0 32px;
 }
 
 .search {
   width: 100%;
-  padding: 18px;
-  border: 1px solid #e5e5e5;
+  padding: 18px 20px;
+  border: 1px solid #e8e8e8;
   border-radius: 9px;
   font-size: 15px;
   outline: none;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
-.search:focus { border-color: #777; }
+.search:focus { border-color: #888; }
 
 .filters {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 30px;
+  margin-bottom: 32px;
 }
 
 .filter {
-  padding: 10px 18px;
   background: white;
-  border: 1px solid #e5e5e5;
+  border: 1px solid #e7e7e7;
+  padding: 11px 18px;
   border-radius: 30px;
   cursor: pointer;
+  font-size: 13px;
+  transition: .2s;
 }
+
+.filter:hover { border-color: #777; }
 
 .filter.active {
   background: #171717;
   color: white;
+  border-color: #171717;
 }
 
 .grid {
@@ -165,43 +201,57 @@ nav a {
 }
 
 .card {
-  padding: 26px;
-  border: 1px solid #eeeeee;
+  border: 1px solid #ededed;
   border-radius: 13px;
-  transition: .25s;
+  padding: 25px;
+  min-height: 235px;
   display: flex;
   flex-direction: column;
-  min-height: 215px;
+  transition: .25s;
+  background: white;
 }
 
 .card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 30px #0000000b;
+  box-shadow: 0 15px 35px #0000000b;
   border-color: #ccc;
 }
 
-.card .icon {
-  font-size: 28px;
-  margin-bottom: 22px;
+.icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #f5f5f5;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  margin-bottom: 23px;
 }
 
 .card h3 { font-size: 20px; }
 
+.category {
+  font-size: 10px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: 7px;
+}
+
 .card p {
-  color: #888;
   font-size: 13px;
-  line-height: 1.6;
-  margin-top: 10px;
+  color: #888;
+  line-height: 1.7;
+  margin-top: 13px;
   flex: 1;
 }
 
 .card a {
-  display: inline-block;
-  margin-top: 22px;
+  text-decoration: none;
   color: #171717;
   font-size: 13px;
   font-weight: 700;
-  text-decoration: none;
+  margin-top: 22px;
 }
 
 .card a:hover { text-decoration: underline; }
@@ -209,31 +259,55 @@ nav a {
 .empty {
   display: none;
   color: #888;
-  padding: 30px 0;
+  padding: 35px 0;
 }
+
+.stats {
+  margin: 0 8% 90px;
+  padding: 35px;
+  background: #171717;
+  color: white;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+  gap: 20px;
+}
+
+.stats h2 { font-size: 32px; }
+.stats p { font-size: 12px; color: #aaa; margin-top: 8px; }
 
 footer {
   padding: 40px 8%;
   border-top: 1px solid #eee;
   display: flex;
   justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
   color: #888;
   font-size: 13px;
 }
 
-@media(max-width: 900px) {
+footer strong { color: #171717; font-size: 20px; }
+
+@media(max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media(max-width: 600px) {
   header { padding: 0 5%; height: 70px; }
-  nav a { margin-left: 12px; font-size: 12px; }
-  .hero { padding: 75px 6%; }
+  nav { gap: 12px; }
+  nav a { font-size: 11px; }
+  .hero { padding: 80px 6%; }
   .hero h1 { letter-spacing: -3px; }
-  .creative { margin: 15px 5% 60px; padding: 30px; }
+  .creative { margin: 0 5% 65px; padding: 35px 25px; }
+  .creative::after { right: 10px; font-size: 85px; }
   .section { padding: 20px 5% 65px; }
+  .section-title { font-size: 34px; }
   .grid { grid-template-columns: 1fr; }
-  footer { padding: 30px 5%; gap: 15px; flex-wrap: wrap; }
+  .stats { margin: 0 5% 65px; padding: 25px 10px; }
+  .stats h2 { font-size: 24px; }
+  footer { padding: 30px 5%; }
 }
 </style>
 </head>
@@ -250,36 +324,37 @@ footer {
 </header>
 
 <section class="hero" id="home">
-  <div class="tag">WELCOME TO THE AI UNIVERSE</div>
+  <div class="eyebrow">WELCOME TO THE AI UNIVERSE</div>
   <h1>Think bigger.<br><span>Create beyond.</span></h1>
   <p>
     Discover powerful AI tools that help you imagine,
-    create, design and build without limits.
+    create, design, research and build without limits.
   </p>
-  <a href="#tools" class="button">Explore AI tools ↗</a>
+  <a href="#tools" class="btn">Explore all tools ↗</a>
 </section>
 
 <section class="creative" id="creative">
   <small>01 — THE CREATIVE MIND</small>
-  <h2>Your mind is the<br>ultimate creative tool.</h2>
+  <h2>Your imagination.<br>Our universe.</h2>
   <p>
-    Every great idea begins with imagination.
-    Explore new possibilities, experiment with
-    technology and turn your creative vision
-    into something real.
+    Every extraordinary creation starts with an idea.
+    Explore new possibilities, experiment with technology
+    and transform your imagination into reality.
   </p>
-  <a href="#tools" class="button">Start creating ↗</a>
+  <a href="#tools" class="btn">Start creating ↗</a>
 </section>
 
 <section class="section" id="tools">
-  <h2>Explore AI tools.</h2>
-  <p class="subtitle">Your next big idea starts here.</p>
+
+  <div class="eyebrow">THE COLLECTION</div>
+  <h2 class="section-title">Explore AI tools.</h2>
+  <p class="subtitle">16 tools. Endless possibilities.</p>
 
   <input
-    type="text"
     class="search"
     id="search"
-    placeholder="Search your favourite AI tools..."
+    type="search"
+    placeholder="Search tools... e.g. ChatGPT, design, video"
     aria-label="Search AI tools"
   >
 
@@ -288,71 +363,159 @@ footer {
     <button class="filter" data-category="assistant">AI Assistants</button>
     <button class="filter" data-category="creative">Creative</button>
     <button class="filter" data-category="video">Video</button>
-    <button class="filter" data-category="search">Research</button>
-    <button class="filter" data-category="build">Build</button>
+    <button class="filter" data-category="research">Research</button>
+    <button class="filter" data-category="coding">Coding</button>
+    <button class="filter" data-category="productivity">Productivity</button>
   </div>
 
   <div class="grid" id="toolGrid">
 
-    <article class="card" data-name="chatgpt" data-category="assistant">
+    <article class="card" data-category="assistant">
       <div class="icon">✳</div>
       <h3>ChatGPT</h3>
-      <p>Your AI assistant for ideas, writing, learning and productivity.</p>
+      <div class="category">AI Assistant</div>
+      <p>Writing, ideas, learning and everyday productivity.</p>
       <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Explore ChatGPT ↗</a>
     </article>
 
-    <article class="card" data-name="runway" data-category="video">
+    <article class="card" data-category="video">
       <div class="icon">▶</div>
       <h3>Runway</h3>
-      <p>Explore AI-powered video generation and creative filmmaking.</p>
+      <div class="category">AI Video</div>
+      <p>AI-powered video creation and creative filmmaking.</p>
       <a href="https://runwayml.com/" target="_blank" rel="noopener noreferrer">Explore Runway ↗</a>
     </article>
 
-    <article class="card" data-name="adobe" data-category="creative">
+    <article class="card" data-category="creative">
       <div class="icon">◈</div>
       <h3>Adobe</h3>
-      <p>Professional creative tools for design, editing and imagination.</p>
+      <div class="category">Creative</div>
+      <p>Professional tools for design, photography and editing.</p>
       <a href="https://www.adobe.com/" target="_blank" rel="noopener noreferrer">Explore Adobe ↗</a>
     </article>
 
-    <article class="card" data-name="notch" data-category="creative">
+    <article class="card" data-category="creative">
       <div class="icon">◉</div>
       <h3>Notch</h3>
-      <p>Real-time visual design and interactive creative experiences.</p>
+      <div class="category">Visual Design</div>
+      <p>Real-time graphics and interactive visual experiences.</p>
       <a href="https://www.notch.one/" target="_blank" rel="noopener noreferrer">Explore Notch ↗</a>
     </article>
 
-    <article class="card" data-name="perplexity" data-category="search">
+    <article class="card" data-category="research">
       <div class="icon">⌕</div>
       <h3>Perplexity</h3>
-      <p>Discover information and research with AI-powered search.</p>
+      <div class="category">AI Research</div>
+      <p>Research and discover information with AI-powered search.</p>
       <a href="https://www.perplexity.ai/" target="_blank" rel="noopener noreferrer">Explore Perplexity ↗</a>
     </article>
 
-    <article class="card" data-name="claude" data-category="assistant">
+    <article class="card" data-category="assistant">
       <div class="icon">✺</div>
       <h3>Claude</h3>
-      <p>AI assistance for thoughtful writing, analysis and coding.</p>
+      <div class="category">AI Assistant</div>
+      <p>Writing, analysis, problem-solving and coding assistance.</p>
       <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer">Explore Claude ↗</a>
     </article>
 
-    <article class="card" data-name="gemini" data-category="assistant">
+    <article class="card" data-category="assistant">
       <div class="icon">✧</div>
       <h3>Gemini</h3>
-      <p>Google's AI assistant for learning, ideas and productivity.</p>
+      <div class="category">AI Assistant</div>
+      <p>Google AI for ideas, learning and productivity.</p>
       <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Explore Gemini ↗</a>
     </article>
 
-    <article class="card" data-name="lovable" data-category="build">
+    <article class="card" data-category="coding">
       <div class="icon">♡</div>
       <h3>Lovable</h3>
-      <p>Build websites and applications with AI-powered development.</p>
+      <div class="category">AI Development</div>
+      <p>Build websites and applications with AI assistance.</p>
       <a href="https://lovable.dev/" target="_blank" rel="noopener noreferrer">Explore Lovable ↗</a>
+    </article>
+
+    <article class="card" data-category="creative">
+      <div class="icon">✦</div>
+      <h3>Midjourney</h3>
+      <div class="category">AI Images</div>
+      <p>Turn creative prompts into unique AI-generated visuals.</p>
+      <a href="https://www.midjourney.com/" target="_blank" rel="noopener noreferrer">Explore Midjourney ↗</a>
+    </article>
+
+    <article class="card" data-category="creative">
+      <div class="icon">▧</div>
+      <h3>Canva</h3>
+      <div class="category">Graphic Design</div>
+      <p>Create presentations, graphics and visual content.</p>
+      <a href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Explore Canva ↗</a>
+    </article>
+
+    <article class="card" data-category="productivity">
+      <div class="icon">♫</div>
+      <h3>ElevenLabs</h3>
+      <div class="category">AI Audio</div>
+      <p>AI voice generation and audio creation tools.</p>
+      <a href="https://elevenlabs.io/" target="_blank" rel="noopener noreferrer">Explore ElevenLabs ↗</a>
+    </article>
+
+    <article class="card" data-category="coding">
+      <div class="icon">⌘</div>
+      <h3>Cursor</h3>
+      <div class="category">AI Coding</div>
+      <p>An AI-powered code editor for software development.</p>
+      <a href="https://cursor.com/" target="_blank" rel="noopener noreferrer">Explore Cursor ↗</a>
+    </article>
+
+    <article class="card" data-category="research">
+      <div class="icon">▤</div>
+      <h3>NotebookLM</h3>
+      <div class="category">AI Research</div>
+      <p>Understand and explore your documents and sources.</p>
+      <a href="https://notebooklm.google.com/" target="_blank" rel="noopener noreferrer">Explore NotebookLM ↗</a>
+    </article>
+
+    <article class="card" data-category="productivity">
+      <div class="icon">▦</div>
+      <h3>Gamma</h3>
+      <div class="category">Productivity</div>
+      <p>Create presentations and visual documents with AI.</p>
+      <a href="https://gamma.app/" target="_blank" rel="noopener noreferrer">Explore Gamma ↗</a>
+    </article>
+
+    <article class="card" data-category="assistant">
+      <div class="icon">◉</div>
+      <h3>DeepSeek</h3>
+      <div class="category">AI Assistant</div>
+      <p>Explore AI chat, reasoning and coding capabilities.</p>
+      <a href="https://www.deepseek.com/" target="_blank" rel="noopener noreferrer">Explore DeepSeek ↗</a>
+    </article>
+
+    <article class="card" data-category="creative">
+      <div class="icon">◫</div>
+      <h3>Figma</h3>
+      <div class="category">UI/UX Design</div>
+      <p>Design interfaces, prototypes and digital experiences.</p>
+      <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer">Explore Figma ↗</a>
     </article>
 
   </div>
 
   <p class="empty" id="empty">No matching tools found. Try another search.</p>
+</section>
+
+<section class="stats">
+  <div>
+    <h2>16+</h2>
+    <p>AI TOOLS</p>
+  </div>
+  <div>
+    <h2>06</h2>
+    <p>CATEGORIES</p>
+  </div>
+  <div>
+    <h2>∞</h2>
+    <p>POSSIBILITIES</p>
+  </div>
 </section>
 
 <footer>
@@ -367,28 +530,29 @@ const cards = document.querySelectorAll(".card");
 const filters = document.querySelectorAll(".filter");
 const empty = document.getElementById("empty");
 
-let category = "all";
+let selectedCategory = "all";
 
 function updateTools() {
   const query = search.value.toLowerCase().trim();
   let visible = 0;
 
   cards.forEach(card => {
-    const name = card.dataset.name;
-    const type = card.dataset.category;
-    const matchesSearch =
-      name.includes(query) ||
-      card.innerText.toLowerCase().includes(query);
+    const text = card.innerText.toLowerCase();
+    const category = card.dataset.category;
+
+    const matchesSearch = text.includes(query);
     const matchesCategory =
-      category === "all" || category === type;
+      selectedCategory === "all" ||
+      selectedCategory === category;
 
     const show = matchesSearch && matchesCategory;
+
     card.style.display = show ? "flex" : "none";
 
     if (show) visible++;
   });
 
-  empty.style.display = visible ? "none" : "block";
+  empty.style.display = visible === 0 ? "block" : "none";
 }
 
 search.addEventListener("input", updateTools);
@@ -396,8 +560,10 @@ search.addEventListener("input", updateTools);
 filters.forEach(button => {
   button.addEventListener("click", () => {
     filters.forEach(item => item.classList.remove("active"));
+
     button.classList.add("active");
-    category = button.dataset.category;
+    selectedCategory = button.dataset.category;
+
     updateTools();
   });
 });

@@ -1,0 +1,18 @@
+{
+  "background_color": "#ffffff",
+  "description": "Discover the best AI tools for creativity, productivity, design and coding. Explore VYZE.",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "jashkshirsagar00-cyber.github",
+  "orientation": "any",
+  "scope": "\t/vyze/",
+  "short_name": "jashkshirsagar00-cyber.github",
+  "start_url": "https://jashkshirsagar00-cyber.github.io/vyze/",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ]
+}
